@@ -1,0 +1,1 @@
+Start SignalForge as a modular monolith rather than immediately creating multiple microservices.
